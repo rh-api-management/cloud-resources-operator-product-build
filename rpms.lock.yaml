@@ -235,13 +235,13 @@ arches:
     name: python3-setuptools-wheel
     evr: 53.0.0-15.el9
     sourcerpm: python-setuptools-53.0.0-15.el9.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/baseos/os/Packages/s/shadow-utils-subid-4.9-17.el9.x86_64.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/baseos/os/Packages/s/shadow-utils-subid-4.9-17.el9_9.1.x86_64.rpm
     repoid: ubi-9-for-x86_64-baseos-rpms
-    size: 93258
-    checksum: sha256:c4efe2980b1f8e18ebf2a83e08f2d4601aa3c0aeedad1484dffac1034f89401e
+    size: 93015
+    checksum: sha256:535daf5b51d457867b7d8fd106499ab01119431bdd93fdf7691b9fad6ea2a01b
     name: shadow-utils-subid
-    evr: 2:4.9-17.el9
-    sourcerpm: shadow-utils-4.9-17.el9.src.rpm
+    evr: 2:4.9-17.el9_9.1
+    sourcerpm: shadow-utils-4.9-17.el9_9.1.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/baseos/os/Packages/t/tar-1.34-13.el9_8.x86_64.rpm
     repoid: ubi-9-for-x86_64-baseos-rpms
     size: 914200
@@ -400,12 +400,12 @@ arches:
     checksum: sha256:2c628f3a03a75a3b992db9dcd0999db7bd90c632b476ef77b996366d36f9a1cf
     name: python3.9
     evr: 3.9.25-17.el9_9.1
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/baseos/source/SRPMS/Packages/s/shadow-utils-4.9-17.el9.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/baseos/source/SRPMS/Packages/s/shadow-utils-4.9-17.el9_9.1.src.rpm
     repoid: ubi-9-for-x86_64-baseos-source-rpms
-    size: 1722127
-    checksum: sha256:96aaea75354d0c85176f47e96f2107de88db093bf31b4baf0abe73c36976526d
+    size: 1756726
+    checksum: sha256:378d4c08558efbf53b3607d9990b3e69f17dece9082ab6acf5ae5e119b13d39e
     name: shadow-utils
-    evr: 2:4.9-17.el9
+    evr: 2:4.9-17.el9_9.1
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/baseos/source/SRPMS/Packages/t/tar-1.34-13.el9_8.src.rpm
     repoid: ubi-9-for-x86_64-baseos-source-rpms
     size: 2312101
